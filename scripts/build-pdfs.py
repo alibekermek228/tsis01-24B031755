@@ -12,6 +12,7 @@ from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import mm
+from reportlab.graphics.shapes import Drawing, Line, Polygon, Rect, String
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
@@ -174,6 +175,105 @@ def csv_table(path: Path, columns: list[tuple[str, str, float]], limit: int | No
     return table
 
 
+def box(drawing: Drawing, x: float, y: float, width: float, height: float, label: str):
+    drawing.add(Rect(x, y, width, height, strokeColor=colors.HexColor("#333333"), fillColor=colors.white, strokeWidth=0.9))
+    drawing.add(String(x + width / 2, y + height / 2 - 3, label, fontName="Arial", fontSize=8.3, textAnchor="middle"))
+
+
+def arrow(drawing: Drawing, x1: float, y1: float, x2: float, y2: float):
+    drawing.add(Line(x1, y1, x2, y2, strokeColor=colors.HexColor("#444444"), strokeWidth=0.8))
+    if abs(x2 - x1) > abs(y2 - y1):
+        sign = 1 if x2 > x1 else -1
+        drawing.add(Polygon([x2, y2, x2 - sign * 5, y2 + 2.5, x2 - sign * 5, y2 - 2.5], fillColor=colors.HexColor("#444444"), strokeColor=None))
+    else:
+        sign = 1 if y2 > y1 else -1
+        drawing.add(Polygon([x2, y2, x2 - 2.5, y2 - sign * 5, x2 + 2.5, y2 - sign * 5], fillColor=colors.HexColor("#444444"), strokeColor=None))
+
+
+def component_diagram():
+    drawing = Drawing(480, 190)
+    box(drawing, 5, 135, 98, 34, "InfinityFree HTTPS")
+    box(drawing, 143, 135, 100, 34, "index.html")
+    box(drawing, 285, 135, 90, 34, "style.css")
+    box(drawing, 143, 72, 100, 34, "app.js")
+    box(drawing, 285, 72, 90, 34, "content.js")
+    box(drawing, 390, 72, 86, 34, "localStorage")
+    box(drawing, 285, 8, 90, 34, "Mail client")
+    arrow(drawing, 103, 152, 143, 152)
+    arrow(drawing, 243, 152, 285, 152)
+    arrow(drawing, 193, 135, 193, 106)
+    arrow(drawing, 243, 89, 285, 89)
+    arrow(drawing, 375, 89, 390, 89)
+    arrow(drawing, 193, 72, 193, 25)
+    arrow(drawing, 193, 25, 285, 25)
+    return drawing
+
+
+def sequence_diagram():
+    drawing = Drawing(480, 208)
+    actors = [(44, "Visitor"), (138, "Buttons"), (232, "app.js"), (326, "content.js"), (426, "Storage")]
+    for x, name in actors:
+        box(drawing, x - 37, 171, 74, 27, name)
+        drawing.add(Line(x, 170, x, 18, strokeColor=colors.HexColor("#AAAAAA"), strokeWidth=0.5, strokeDashArray=[3, 3]))
+    steps = [
+        (44, 138, 146, "select language"),
+        (138, 232, 121, "language code"),
+        (232, 326, 96, "read strings"),
+        (326, 232, 71, "translations"),
+        (232, 426, 46, "save code"),
+        (232, 44, 21, "update page and lang"),
+    ]
+    for x1, x2, y, label in steps:
+        arrow(drawing, x1, y, x2, y)
+        drawing.add(String((x1 + x2) / 2, y + 5, label, fontName="Arial", fontSize=7.5, textAnchor="middle"))
+    return drawing
+
+
+def wireframe_diagram():
+    drawing = Drawing(480, 166)
+    drawing.add(String(10, 151, "Desktop 1440 px", fontName="Arial-Bold", fontSize=9))
+    drawing.add(String(309, 151, "Mobile 375 px", fontName="Arial-Bold", fontSize=9))
+    drawing.add(Rect(10, 8, 270, 132, strokeColor=colors.HexColor("#333333"), fillColor=colors.white, strokeWidth=0.8))
+    drawing.add(Rect(309, 8, 135, 132, strokeColor=colors.HexColor("#333333"), fillColor=colors.white, strokeWidth=0.8))
+    for x, y, w, h, label in [
+        (16, 112, 258, 21, "Logo    Navigation    KK / RU / EN"),
+        (16, 65, 258, 40, "Intro / portrait / work link"),
+        (16, 36, 125, 22, "Education / subjects"),
+        (149, 36, 125, 22, "Projects / plans"),
+        (16, 14, 258, 16, "Contact / privacy"),
+        (315, 112, 123, 21, "Logo   Languages   Menu"),
+        (315, 81, 123, 25, "Intro / portrait"),
+        (315, 57, 123, 18, "Education / subjects"),
+        (315, 35, 123, 18, "Activities / projects"),
+        (315, 14, 123, 16, "Plans / contact / privacy"),
+    ]:
+        drawing.add(Rect(x, y, w, h, strokeColor=colors.HexColor("#999999"), fillColor=None, strokeWidth=0.5))
+        drawing.add(String(x + w / 2, y + h / 2 - 2.5, label, fontName="Arial", fontSize=6.6, textAnchor="middle"))
+    return drawing
+
+
+def site_map_diagram():
+    drawing = Drawing(480, 180)
+    box(drawing, 12, 138, 115, 30, "KK / RU / EN")
+    box(drawing, 182, 138, 115, 30, "Home / Intro")
+    arrow(drawing, 127, 153, 182, 153)
+    targets = [
+        (10, 74, "Education"), (130, 74, "Subjects"), (250, 74, "Activities"), (370, 74, "Projects"),
+        (70, 10, "Plans"), (190, 10, "Contact"), (310, 10, "Privacy"),
+    ]
+    drawing.add(Line(239, 138, 239, 121, strokeColor=colors.HexColor("#444444"), strokeWidth=0.8))
+    drawing.add(Line(65, 121, 425, 121, strokeColor=colors.HexColor("#444444"), strokeWidth=0.8))
+    for x, y, label in targets:
+        box(drawing, x, y, 100, 29, label)
+        center = x + 50
+        if y == 74:
+            arrow(drawing, center, 121, center, y + 29)
+        else:
+            drawing.add(Line(center, 74, center, y + 29, strokeColor=colors.HexColor("#444444"), strokeWidth=0.8))
+            arrow(drawing, center, y + 38, center, y + 29)
+    return drawing
+
+
 def build_report():
     story = [
         Spacer(1, 16 * mm),
@@ -185,6 +285,21 @@ def build_report():
     ]
     for name in ["01_requirements.md", "02_content_privacy.md", "03_design.md"]:
         story.extend(md_blocks(ROOT / "docs" / name))
+    story.append(PageBreak())
+    story.append(paragraph("Design diagrams and wireframes", "H1Local"))
+    story.append(paragraph("Component relationships", "H2Local"))
+    story.append(component_diagram())
+    story.append(paragraph("Editable source: docs/diagrams/components.mmd", "SmallLocal"))
+    story.append(paragraph("Language-switch sequence", "H2Local"))
+    story.append(sequence_diagram())
+    story.append(paragraph("Editable source: docs/diagrams/language-sequence.mmd", "SmallLocal"))
+    story.append(PageBreak())
+    story.append(paragraph("Low-fidelity layout sketches", "H1Local"))
+    story.append(wireframe_diagram())
+    story.append(paragraph("Editable source: docs/diagrams/wireframes.md", "SmallLocal"))
+    story.append(paragraph("Section map", "H2Local"))
+    story.append(site_map_diagram())
+    story.append(paragraph("Editable source: docs/diagrams/site-map.mmd", "SmallLocal"))
     story.append(paragraph("Requirements register", "H1Local"))
     story.append(csv_table(ROOT / "docs/requirements.csv", [("id", "ID", 20), ("type", "Type", 17), ("text", "Requirement or acceptance criterion", 115), ("iteration", "Iter.", 20)]))
     story.extend(md_blocks(ROOT / "docs/04_testing.md"))

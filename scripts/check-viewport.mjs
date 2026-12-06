@@ -7,10 +7,15 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace
 const evidence = path.join(root, 'docs', 'evidence');
 await fs.mkdir(evidence, { recursive: true });
 const { chromium } = await import(pathToFileURL(path.join(modules, 'playwright/index.mjs')).href);
-const browser = await chromium.launch({ headless: true, executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+const prefix = process.env.CHECK_BROWSER_PREFIX || 'local';
+const executablePath = process.env.CHECK_BROWSER_EXE || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+const browser = await chromium.launch({ headless: true, executablePath });
 try {
   const page = await browser.newPage({ viewport: { width: 375, height: 812 }, deviceScaleFactor: 1 });
   await page.goto('http://127.0.0.1:4175/', { waitUntil: 'networkidle' });
+  const localLoadMs = await page.evaluate(() => performance.getEntriesByType('navigation')[0]?.domContentLoadedEventEnd);
+  if (!Number.isFinite(localLoadMs) || localLoadMs >= 3000) throw new Error(`local DOM content load exceeded 3 s: ${localLoadMs}`);
+  console.log(`local DOM content load: ${Math.round(localLoadMs)} ms`);
   for (const [testId, language] of [['lang-kk', 'kk'], ['lang-ru', 'ru'], ['lang-en', 'en']]) {
     await page.getByTestId(testId).click();
     const state = await page.evaluate(() => ({ viewport: innerWidth, scroll: document.documentElement.scrollWidth, lang: document.documentElement.lang }));
@@ -19,7 +24,7 @@ try {
     }
     console.log(`${language}: ${JSON.stringify(state)}`);
   }
-  await page.screenshot({ path: path.join(evidence, 'local-mobile-375.png'), fullPage: true });
+  await page.screenshot({ path: path.join(evidence, `${prefix}-mobile-375.png`), fullPage: true });
   await page.getByTestId('menu').click();
   const menuOpen = await page.getByTestId('menu').getAttribute('aria-expanded');
   if (menuOpen !== 'true') throw new Error(`menu did not open: ${menuOpen}`);
@@ -57,7 +62,7 @@ try {
   console.log(`keyboard: ${JSON.stringify(keyboard)}`);
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto('http://127.0.0.1:4175/', { waitUntil: 'networkidle' });
-  await page.screenshot({ path: path.join(evidence, 'local-desktop-1440.png'), fullPage: true });
+  await page.screenshot({ path: path.join(evidence, `${prefix}-desktop-1440.png`), fullPage: true });
 } finally {
   await browser.close();
 }

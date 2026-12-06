@@ -1,5 +1,5 @@
 URL: pending verified InfinityFree HTTPS deployment
-Commit: v1.0
+Release tag: pending deployment and hosted checks
 Test credentials: not required; the site has no login
 Known limitations:
 The contact form uses mailto and requires the visitor's email application.

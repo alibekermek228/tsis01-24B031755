@@ -8,5 +8,6 @@ The following public HTTPS URLs were requested from the local machine. HTTP 200 
 | https://github.com/alibekermek228/NomadTrips | HEAD | 200 | Source repository |
 | https://dexis-cryptoapp.netlify.app/ | GET | 200 | Dexis |
 | https://nomadtrips-app-alibekermek228s-projects.vercel.app/ | GET | 200 | NomadTrips |
+| https://github.com/alibekermek228/tsis01-24B031755 | HEAD | 200 | TSIS source and submission archive |
 
 LinkedIn may reject automated HEAD requests; its URL was supplied by the student and should be checked manually in a normal browser.

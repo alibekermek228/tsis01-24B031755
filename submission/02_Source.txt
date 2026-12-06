@@ -1,4 +1,4 @@
 Repository: https://github.com/alibekermek228/tsis01-24B031755
 Vibe platform: Codex
-Vibe platform project: https://github.com/alibekermek228/tsis01-24B031755
-Note: Codex was used in a local workspace; the public GitHub repository is the shareable project record. This chat contains private images and is not shared publicly.
+Vibe platform: Codex (local workspace; no separate public Codex share URL)
+Project/source archive: https://github.com/alibekermek228/tsis01-24B031755

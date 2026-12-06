@@ -2,7 +2,7 @@ The five required files are generated from the repository sources:
 
 - 01_Report.pdf: requirements, design, tests, deployment and reflection
 - 02_Source.txt: public repository and Codex project record
-- 03_AI_Evidence.pdf: real chat response checkpoints and review decisions
+- 03_AI_Evidence.pdf: at least six real chat exchanges and review decisions
 - 04_Demo.txt: production site URL, release tag, access and limitations
 - 05_presentation.pptx: six-slide project presentation
 

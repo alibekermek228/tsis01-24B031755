@@ -50,8 +50,9 @@ text(slide, 'Profile heading', 'PROFILE', 74, 265, 440, 40, '15pt', gray, true);
 text(slide, 'Profile', 'Third-year Information Systems student at KBTU\nGymnasium No. 35, Almaty\nAlgorithms, databases, networks and OOP', 74, 318, 530, 220, '20pt', '#F1F1F1');
 text(slide, 'Sections heading', 'SITE SECTIONS', 670, 265, 460, 40, '15pt', gray, true);
 text(slide, 'Sections', 'Intro  /  Education  /  Subjects  /  Activities\nProjects  /  Plans  /  Contact  /  Privacy', 670, 318, 520, 170, '20pt', '#F1F1F1');
+text(slide, 'Selected projects', 'Download Service  /  NomadTrips  /  Dexis', 670, 472, 520, 45, '17pt', '#C8C8C8');
 text(slide, 'Language note', 'Kazakh, Russian and English content changes in place.', 74, 574, 1060, 45, '18pt', '#C8C8C8');
-slide.speakerNotes.text = 'Source: src/content.js and docs/01_requirements.md.';
+slide.speakerNotes.text = 'Source: src/content.js, docs/01_requirements.md and project links in README.md.';
 
 slide = body('Technical design', 'Static files keep deployment simple and the source easy to inspect', 3);
 const components = [
@@ -73,16 +74,16 @@ slide = body('Two development iterations', 'Requirements and prototype first, th
 text(slide, 'Iteration one', '01  STRUCTURE', 74, 275, 500, 52, '22pt', white, true);
 text(slide, 'Iteration one detail', 'Requirements, privacy inventory, design diagrams, three-language content, navigation and project links.', 74, 342, 500, 210, '19pt', '#D0D0D0');
 text(slide, 'Iteration two', '02  QUALITY', 666, 275, 500, 52, '22pt', white, true);
-text(slide, 'Iteration two detail', 'Contact validation, focus behavior, mobile heading fix, link checks, test log and review decisions.', 666, 342, 500, 210, '19pt', '#D0D0D0');
+text(slide, 'Iteration two detail', 'Fixed a Kazakh mobile heading that overflowed. Added translated labels, visible focus and form validation. Checked links and logged results.', 666, 342, 500, 210, '19pt', '#D0D0D0');
 slide.speakerNotes.text = 'Source: docs/01_requirements.md, docs/03_design.md and Git commit history.';
 
 slide = body('Test results', 'Observed local results as of 6 December 2026', 5);
-text(slide, 'Pass count', '14', 74, 282, 320, 144, '76pt', white, true);
+text(slide, 'Pass count', '16', 74, 282, 320, 144, '76pt', white, true);
 text(slide, 'Pass label', 'PASS', 74, 426, 320, 46, '19pt', '#CFCFCF', true);
-text(slide, 'Open count', '2', 490, 282, 320, 144, '76pt', white, true);
+text(slide, 'Open count', '4', 490, 282, 320, 144, '76pt', white, true);
 text(slide, 'Open label', 'OPEN OR BLOCKED', 490, 426, 400, 46, '19pt', '#CFCFCF', true);
-text(slide, 'Open detail', 'A valid mailto draft and independent human phone test still need direct verification.', 74, 540, 1060, 92, '18pt', '#B8B8B8');
-slide.speakerNotes.text = 'Source: docs/tests.csv, 16 test rows. FAIL means an unmet or unverified criterion.';
+text(slide, 'Open detail', 'Valid mailto draft, independent phone test and two hosted checks remain open.', 74, 540, 1060, 92, '18pt', '#B8B8B8');
+slide.speakerNotes.text = 'Source: docs/tests.csv, 20 test rows. FAIL means an unmet or unverified criterion.';
 
 slide = body('Release status', 'Public source is available; production hosting still needs the account', 6);
 text(slide, 'Repository heading', 'PUBLIC REPOSITORY', 74, 278, 1060, 42, '17pt', gray, true);
