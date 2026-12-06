@@ -14,9 +14,9 @@ First usable local prototype was committed as 8e36877. The three-language page, 
 
 ## 04 Quality
 
-Automated source checks and local browser observations are documented in docs/04_testing.md. The exact 375 px viewport and a keyboard-only route to Privacy now pass in Chrome. A valid mailto draft in a normal browser and independent human testing remain open. Teacher quality review is pending.
+Automated source checks and local browser observations are documented in docs/04_testing.md. The exact 375 px viewport and a keyboard-only route to Privacy now pass in Chrome. The iPhone 17 Safari manual review is recorded; only a valid mailto draft in a normal browser remains open. Teacher quality review is pending.
 
 ## 05 Launch
 
-The InfinityFree account, free HTTPS subdomain and `htdocs` upload are complete. Hosted desktop and 375 px checks pass and are recorded in `docs/evidence/hosted-check.md`. Final PDFs and presentation are regenerated after the deployment update, and the `v1.0` tag is pushed. The Microsoft Forms response remains a student submission step; the independent human test and normal-browser mailto check are still open.
+The InfinityFree account, free HTTPS subdomain and `htdocs` upload are complete. Hosted desktop and 375 px checks pass and are recorded in `docs/evidence/hosted-check.md`. Final PDFs and presentation are regenerated after the deployment update, and the `v1.0` tag is pushed. The Microsoft Forms response remains a student submission step; the normal-browser mailto check is still open.
 

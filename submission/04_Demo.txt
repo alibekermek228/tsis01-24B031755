@@ -4,4 +4,4 @@ Test credentials: not required; the site has no login
 Known limitations:
 The contact form uses mailto and requires the visitor's email application.
 The controlled browser could not verify valid mailto navigation.
-An independent human phone test remains pending; hosted checks are recorded in docs/evidence/hosted-check.md.
+The iPhone 17 Safari manual review is recorded in docs/evidence/manual-phone-test.md; hosted checks are recorded in docs/evidence/hosted-check.md.
