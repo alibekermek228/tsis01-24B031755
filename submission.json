@@ -2,9 +2,9 @@
   "student_id": "24B031755",
   "full_name": "Yermekuly Alibek",
   "group": "Tue, 16 - 19",
-  "site_url": "",
+  "site_url": "https://alibek-ermek.nfy.fyi/",
   "repo_url": "https://github.com/alibekermek228/tsis01-24B031755",
-  "release_tag": null,
+  "release_tag": "v1.0",
   "vibe_platform": "Codex",
   "vibe_project_url": "https://github.com/alibekermek228/tsis01-24B031755",
   "languages": [
@@ -15,6 +15,7 @@
   "has_auth": false,
   "known_limitations": [
     "The mailto contact form requires the visitor's email application; a valid draft could not be verified in the controlled browser.",
-    "InfinityFree deployment, hosted checks and an independent human test are pending."
+    "The mailto contact form requires the visitor's email application; a valid draft could not be verified in the controlled browser.",
+    "An independent human phone test is still pending."
   ]
 }

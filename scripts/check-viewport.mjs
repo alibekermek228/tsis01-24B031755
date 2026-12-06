@@ -8,11 +8,12 @@ const evidence = path.join(root, 'docs', 'evidence');
 await fs.mkdir(evidence, { recursive: true });
 const { chromium } = await import(pathToFileURL(path.join(modules, 'playwright/index.mjs')).href);
 const prefix = process.env.CHECK_BROWSER_PREFIX || 'local';
+const baseUrl = process.env.CHECK_BASE_URL || 'http://127.0.0.1:4175/';
 const executablePath = process.env.CHECK_BROWSER_EXE || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const browser = await chromium.launch({ headless: true, executablePath });
 try {
   const page = await browser.newPage({ viewport: { width: 375, height: 812 }, deviceScaleFactor: 1 });
-  await page.goto('http://127.0.0.1:4175/', { waitUntil: 'networkidle' });
+  await page.goto(baseUrl, { waitUntil: 'networkidle' });
   const localLoadMs = await page.evaluate(() => performance.getEntriesByType('navigation')[0]?.domContentLoadedEventEnd);
   if (!Number.isFinite(localLoadMs) || localLoadMs >= 3000) throw new Error(`local DOM content load exceeded 3 s: ${localLoadMs}`);
   console.log(`local DOM content load: ${Math.round(localLoadMs)} ms`);
@@ -32,7 +33,7 @@ try {
   const focus = await page.evaluate(() => ({ hash: location.hash, active: document.activeElement?.getAttribute('data-section'), scroll: document.documentElement.scrollWidth }));
   if (focus.hash !== '#privacy' || focus.active !== 'privacy' || focus.scroll > 375) throw new Error(`privacy navigation failed: ${JSON.stringify(focus)}`);
   console.log(`menu: ${JSON.stringify(focus)}`);
-  await page.goto('http://127.0.0.1:4175/', { waitUntil: 'networkidle' });
+  await page.goto(baseUrl, { waitUntil: 'networkidle' });
   let reachedMenu = false;
   for (let i = 0; i < 25; i++) {
     await page.keyboard.press('Tab');
@@ -61,7 +62,7 @@ try {
   if (keyboard.hash !== '#privacy' || keyboard.active !== 'privacy') throw new Error(`keyboard navigation failed: ${JSON.stringify(keyboard)}`);
   console.log(`keyboard: ${JSON.stringify(keyboard)}`);
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('http://127.0.0.1:4175/', { waitUntil: 'networkidle' });
+  await page.goto(baseUrl, { waitUntil: 'networkidle' });
   await page.screenshot({ path: path.join(evidence, `${prefix}-desktop-1440.png`), fullPage: true });
 } finally {
   await browser.close();

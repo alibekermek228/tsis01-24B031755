@@ -7,7 +7,7 @@ An original responsive personal portfolio in Kazakh, Russian and English, with p
 ## Links
 
 - Repository: https://github.com/alibekermek228/tsis01-24B031755
-- Public InfinityFree site: recorded in submission.json and submission/04_Demo.txt after deployment
+- Public InfinityFree site: https://alibek-ermek.nfy.fyi/
 - Source projects: https://github.com/alibekermek228/download-service and https://github.com/alibekermek228/NomadTrips
 
 ## Run and verify

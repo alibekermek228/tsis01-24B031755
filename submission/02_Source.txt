@@ -2,3 +2,4 @@ Repository: https://github.com/alibekermek228/tsis01-24B031755
 Vibe platform: Codex
 Vibe platform: Codex (local workspace; no separate public Codex share URL)
 Project/source archive: https://github.com/alibekermek228/tsis01-24B031755
+Public site: https://alibek-ermek.nfy.fyi/

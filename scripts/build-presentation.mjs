@@ -77,12 +77,12 @@ text(slide, 'Iteration two', '02  QUALITY', 666, 275, 500, 52, '22pt', white, tr
 text(slide, 'Iteration two detail', 'Fixed a Kazakh mobile heading that overflowed. Added translated labels, visible focus and form validation. Checked links and logged results.', 666, 342, 500, 210, '19pt', '#D0D0D0');
 slide.speakerNotes.text = 'Source: docs/01_requirements.md, docs/03_design.md and Git commit history.';
 
-slide = body('Test results', 'Observed local results as of 6 December 2026', 5);
-text(slide, 'Pass count', '16', 74, 282, 320, 144, '76pt', white, true);
+slide = body('Test results', 'Observed local and hosted results as of 6 December 2026', 5);
+text(slide, 'Pass count', '18', 74, 282, 320, 144, '76pt', white, true);
 text(slide, 'Pass label', 'PASS', 74, 426, 320, 46, '19pt', '#CFCFCF', true);
-text(slide, 'Open count', '4', 490, 282, 320, 144, '76pt', white, true);
+text(slide, 'Open count', '2', 490, 282, 320, 144, '76pt', white, true);
 text(slide, 'Open label', 'OPEN OR BLOCKED', 490, 426, 400, 46, '19pt', '#CFCFCF', true);
-text(slide, 'Open detail', 'Valid mailto draft, independent phone test and two hosted checks remain open.', 74, 540, 1060, 92, '18pt', '#B8B8B8');
+text(slide, 'Open detail', 'Valid mailto draft and independent phone test remain open.', 74, 540, 1060, 92, '18pt', '#B8B8B8');
 slide.speakerNotes.text = 'Source: docs/tests.csv, 20 test rows. FAIL means an unmet or unverified criterion.';
 
 slide = body('Release status', 'Public source is available; production hosting still needs the account', 6);
@@ -90,8 +90,8 @@ text(slide, 'Repository heading', 'PUBLIC REPOSITORY', 74, 278, 1060, 42, '17pt'
 text(slide, 'Repository URL', 'github.com/alibekermek228/tsis01-24B031755', 74, 328, 1080, 65, '24pt', white);
   rule(slide, 74, 422, 1130);
 text(slide, 'Next heading', 'BEFORE FINAL SUBMISSION', 74, 452, 1050, 42, '17pt', gray, true);
-text(slide, 'Next steps', 'Publish on InfinityFree over HTTPS. Test all languages on the hosted site. Record an independent phone test. Finalize PDFs and v1.0 SHA in Microsoft Forms.', 74, 505, 1080, 126, '19pt', '#E0E0E0');
-slide.speakerNotes.text = 'Source: docs/06_deployment.md and TSIS Submission Guide. These are pending steps.';
+text(slide, 'Next steps', 'Collect the independent phone-test result, verify the mailto draft in a normal browser, and enter the v1.0 SHA in Microsoft Forms.', 74, 505, 1080, 126, '19pt', '#E0E0E0');
+slide.speakerNotes.text = 'Source: docs/04_testing.md, docs/06_deployment.md and TSIS Submission Guide. Hosting and hosted checks are complete; these two tests remain open.';
 
 const tmp = path.join(root, 'tmp', 'presentation');
 await fs.mkdir(tmp, { recursive: true });
