@@ -9,7 +9,7 @@ FR-07,FR,,Visitors can read a concise privacy statement,high,1
 FR-08,FR,,Visitors can use a validated contact form that opens their mail client,medium,2
 NFR-01,NFR,,Layout works at 375px without horizontal scrolling,high,1
 NFR-02,NFR,,Keyboard navigation and visible focus work across controls,high,1
-NFR-03,NFR,,No private identifiers secrets or protected files are published,high,1
+NFR-03,NFR,,No private identifiers secrets protected files personal image or recruiter content is published,high,1
 NFR-04,NFR,,Every published resource uses HTTPS and loads without an essential broken link,high,2
 NFR-05,NFR,,Essential content reaches DOMContentLoaded within 3 seconds in the 375 px local check without external runtime dependencies,medium,2
 NFR-06,NFR,,Translations are maintained in one separate content dictionary,medium,2

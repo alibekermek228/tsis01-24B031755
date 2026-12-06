@@ -22,7 +22,7 @@ The local browser test is recorded in docs/evidence/local-browser-log.md. Local 
 
 ## Checks on hosted site
 
-The hosted check verified home load over HTTPS, all three language buttons and `<html lang>`, all eight sections, desktop and 375 px mobile, portrait, project links and keyboard focus. Outcomes are in docs/tests.csv and docs/evidence/hosted-check.md. A second person's manual test and normal-browser mailto draft check remain pending.
+The hosted check verified home load over HTTPS, all three language buttons and `<html lang>`, all eight sections, desktop and 375 px mobile, project links, keyboard focus and the absence of removed personal content. Outcomes are in docs/tests.csv and docs/evidence/hosted-check.md. A second person's manual test and normal-browser mailto draft check remain pending.
 
 ## Hosting limitations
 

@@ -1,4 +1,4 @@
-import { content } from "./content.js";
+import { content } from "./content.js?v=20261206p";
 
 const supported = ["kk", "ru", "en"];
 const nav = document.getElementById("primary-nav");

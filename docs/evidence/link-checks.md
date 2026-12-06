@@ -10,6 +10,5 @@ The following public HTTPS URLs were requested from the local machine. HTTP 200 
 | https://nomadtrips-app-alibekermek228s-projects.vercel.app/ | GET | 200 | NomadTrips |
 | https://github.com/alibekermek228/tsis01-24B031755 | HEAD | 200 | TSIS source and submission archive |
 | https://alibek-ermek.nfy.fyi/ | GET | 200 | Public InfinityFree portfolio |
-| https://alibek-ermek.nfy.fyi/assets/portrait.jpg | HEAD | 200 | Hosted portrait asset |
 
 LinkedIn may reject automated HEAD requests; its URL was supplied by the student and should be checked manually in a normal browser.

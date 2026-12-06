@@ -8,7 +8,7 @@ The reviewer inspected the requirements CSV, the one-page architecture, three-la
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
-| R-01 | Translate remaining aria labels, portrait alt/caption and footer navigation | accepted | English fragments remained after language switching | src/content.js, src/index.html, T-01 to T-03 |
+| R-01 | Translate remaining aria labels and footer navigation | accepted | English fragments remained after language switching | src/content.js, src/index.html, T-01 to T-03 |
 | R-02 | Make in-page navigation move keyboard focus to its destination | accepted | Menu closed and scrolled but focus initially stayed on its button | src/app.js, T-04 |
 | R-03 | Add explicit contact length checks and focus/aria-invalid feedback | accepted | HTML maxlength alone does not cover programmatically assigned values; errors needed a focus target | src/app.js, src/style.css, T-10 and T-11 |
 | R-04 | State that the contact form sends messages to a site server | corrected | Source shows mailto navigation only; no fetch or server endpoint; wording was changed to explain local draft behavior | src/app.js, src/content.js, T-12 |

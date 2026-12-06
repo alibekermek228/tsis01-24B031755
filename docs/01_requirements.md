@@ -2,7 +2,7 @@
 
 ## Target audience and goals
 
-KBTU instructors, classmates, internship recruiters and collaborators need a concise, credible view of Alibek's education, projects and interests. Their tasks are to read in Kazakh, Russian or English; inspect project evidence; and find a professional contact route.
+KBTU instructors, classmates and collaborators need a concise, credible view of Alibek's education, projects and interests. Their tasks are to read in Kazakh, Russian or English; inspect project evidence; and find a professional contact route.
 
 ## Scope and exclusions
 

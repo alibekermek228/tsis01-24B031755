@@ -78,12 +78,12 @@ text(slide, 'Iteration two detail', 'Fixed a Kazakh mobile heading that overflow
 slide.speakerNotes.text = 'Source: docs/01_requirements.md, docs/03_design.md and Git commit history.';
 
 slide = body('Test results', 'Observed local and hosted results as of 6 December 2026', 5);
-text(slide, 'Pass count', '18', 74, 282, 320, 144, '76pt', white, true);
+text(slide, 'Pass count', '19', 74, 282, 320, 144, '76pt', white, true);
 text(slide, 'Pass label', 'PASS', 74, 426, 320, 46, '19pt', '#CFCFCF', true);
 text(slide, 'Open count', '2', 490, 282, 320, 144, '76pt', white, true);
 text(slide, 'Open label', 'OPEN OR BLOCKED', 490, 426, 400, 46, '19pt', '#CFCFCF', true);
 text(slide, 'Open detail', 'Valid mailto draft and independent phone test remain open.', 74, 540, 1060, 92, '18pt', '#B8B8B8');
-slide.speakerNotes.text = 'Source: docs/tests.csv, 20 test rows. FAIL means an unmet or unverified criterion.';
+slide.speakerNotes.text = 'Source: docs/tests.csv, 21 test rows. FAIL means an unmet or unverified criterion.';
 
 slide = body('Release status', 'Public source is available; production hosting still needs the account', 6);
 text(slide, 'Repository heading', 'PUBLIC REPOSITORY', 74, 278, 1060, 42, '17pt', gray, true);

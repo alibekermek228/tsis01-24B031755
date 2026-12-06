@@ -237,12 +237,12 @@ def wireframe_diagram():
     drawing.add(Rect(309, 8, 135, 132, strokeColor=colors.HexColor("#333333"), fillColor=colors.white, strokeWidth=0.8))
     for x, y, w, h, label in [
         (16, 112, 258, 21, "Logo    Navigation    KK / RU / EN"),
-        (16, 65, 258, 40, "Intro / portrait / work link"),
+        (16, 65, 258, 40, "Intro / identity / work link"),
         (16, 36, 125, 22, "Education / subjects"),
         (149, 36, 125, 22, "Projects / plans"),
         (16, 14, 258, 16, "Contact / privacy"),
         (315, 112, 123, 21, "Logo   Languages   Menu"),
-        (315, 81, 123, 25, "Intro / portrait"),
+        (315, 81, 123, 25, "Intro / identity"),
         (315, 57, 123, 18, "Education / subjects"),
         (315, 35, 123, 18, "Activities / projects"),
         (315, 14, 123, 16, "Plans / contact / privacy"),

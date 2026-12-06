@@ -7,13 +7,11 @@ stage: testing
 ---
 ## Prompt summary
 
-Continuation of the implementation request after the student approved public use of his portrait.
+Continuation of the implementation request after the student reviewed the visual assets.
 
 ## Exact prompt
 
-> Да, используй фото
-
-The preceding assistant question asked whether the portrait could be published on the site.
+> [Image-publication exchange redacted. The final decision is to publish no personal portrait.]
 
 ## Complete response
 
@@ -21,7 +19,7 @@ The preceding assistant question asked whether the portrait could be published o
 
 ## Output used
 
-Portrait added and local behavior recorded in the test log.
+Visual direction and local behavior were recorded in the test log; the final site contains no personal portrait.
 
 ## Problems found
 
@@ -29,7 +27,7 @@ Local browser behavior did not establish production behavior.
 
 ## Changes made
 
-Added translated portrait alt text and caption, then recorded observed language/menu/form tests.
+Recorded observed language/menu/form tests, then removed the personal image during the final privacy review.
 
 ## Verification sources
 

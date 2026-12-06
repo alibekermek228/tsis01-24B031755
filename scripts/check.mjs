@@ -18,7 +18,8 @@ for (const lang of ["kk", "ru", "en"]) assert.ok(html.includes(`data-testid="lan
 assert.ok(html.includes('data-testid="menu"'));
 assert.ok(html.includes('<meta charset="utf-8">'));
 assert.ok(html.includes('name="viewport"'));
-assert.ok(html.includes('alt="Portrait of Alibek Yermekuly"'));
+assert.ok(!/<img\b/i.test(html), "No portrait image should be published");
+assert.ok(!/portrait|bank centercredit|activity4/i.test(`${html}\n${css}\n${app}\n${JSON.stringify(content)}`), "Removed private content must not remain in source");
 assert.ok(css.includes(":focus-visible"));
 assert.ok(css.includes("@media(max-width:650px)"));
 assert.ok(app.includes("document.documentElement.lang = next"));

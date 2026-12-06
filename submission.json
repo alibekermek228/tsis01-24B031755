@@ -15,7 +15,6 @@
   "has_auth": false,
   "known_limitations": [
     "The mailto contact form requires the visitor's email application; a valid draft could not be verified in the controlled browser.",
-    "The mailto contact form requires the visitor's email application; a valid draft could not be verified in the controlled browser.",
     "An independent human phone test is still pending."
   ]
 }

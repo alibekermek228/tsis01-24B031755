@@ -8,8 +8,8 @@ Local URL: http://127.0.0.1:4175/ (development only; not a public submitted URL)
 - Empty contact form displayed the Kazakh required-fields message, marked contact-name invalid and focused it.
 - Nonempty form with invalid email displayed the Kazakh email error, marked contact-email invalid and focused it.
 - Valid mailto activation was blocked by the browser security policy. It was not retried or counted as passing.
-- Portrait completed loading and its Kazakh alt text was present. Education, four subjects, projects and privacy text were present in the accessibility tree.
+- No personal image is rendered. Education, four subjects, projects, activities and privacy text were present in the accessibility tree.
 - The contact section has visible focus behavior in code, but a full keyboard-only human walk has not been performed. No claim is made for exact 375 px width or a second browser.
-- Automated source check: PASS: 3 languages, 99 translation references, 8 sections, selectors, metadata and source checks.
+- Automated source check: PASS: 3 languages, 94 translation references, 8 sections, selectors, metadata and source checks.
 
-This log records observed facts, not a screenshot. Hosted-site evidence will be added after InfinityFree deployment.
+This log records observed facts, not a screenshot. Hosted-site evidence is in hosted-check.md.
