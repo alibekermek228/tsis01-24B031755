@@ -1,1 +1,16 @@
 test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,Select ҚАЗ,Kazakh copy and html lang kk,Kazakh title and lang kk; section preserved,PASS,2026-12-06,docs/evidence/local-browser-log.md,
+T-02,AC-02,language,Select РУС,Russian copy and html lang ru,Russian title and lang ru; section preserved,PASS,2026-12-06,docs/evidence/local-browser-log.md,
+T-03,AC-03,language,Select ENG,English copy and html lang en,English title and lang en; section preserved,PASS,2026-12-06,docs/evidence/local-browser-log.md,
+T-04,AC-04,navigation,Open mobile menu and select Projects,Projects anchor and focus; menu closes,Hash #projects and focus projects; menu closed,PASS,2026-12-06,docs/evidence/local-browser-log.md,
+T-05,AC-05,responsive,Inspect narrow browser width 618 px,No horizontal overflow at 375 px,Observed 603 px scrollWidth at 618 px viewport; exact 375 px not tested,FAIL,2026-12-06,docs/evidence/local-browser-log.md,Reduce heading size then test at 375 px
+T-06,AC-06,content,Inspect education section,KBTU major and Gymnasium 35 present,All present in three-language content and browser tree,PASS,2026-12-06,docs/evidence/local-browser-log.md,
+T-07,AC-07,content,Inspect subjects section,Four subject summaries present,Four summaries rendered in browser tree,PASS,2026-12-06,docs/evidence/local-browser-log.md,
+T-08,AC-08,links,HTTP HEAD both project repository URLs,HTTPS pages respond,Both returned HTTP 200,PASS,2026-12-06,docs/evidence/link-checks.md,
+T-09,AC-09,links,HTTP GET both live demo URLs,HTTPS demos load application titles,Dexis and NomadTrips titles returned HTTP 200,PASS,2026-12-06,docs/evidence/link-checks.md,
+T-10,AC-10,form,Submit empty form,Translated error and first invalid field focused,Kazakh error and contact-name aria-invalid true,PASS,2026-12-06,docs/evidence/local-browser-log.md,
+T-11,AC-10,error,Submit nonempty form with invalid email,Translated email error and field focused,Kazakh email error and contact-email aria-invalid true,PASS,2026-12-06,docs/evidence/local-browser-log.md,
+T-12,AC-11,form,Submit valid contact form,Mail client opens a draft,Browser security policy blocked mailto navigation; not verified,FAIL,2026-12-06,docs/evidence/local-browser-log.md,Requires user manual verification in a normal browser
+T-13,AC-12,accessibility,Inspect keyboard focus after menu navigation,Section focus and visible focus styling,Focus moved to projects; focus-visible CSS present; full keyboard walk pending,FAIL,2026-12-06,docs/evidence/local-browser-log.md,Complete keyboard-only walk with a human
+T-14,,security,Scan source for insecure assets and validate translations,No insecure http assets or missing keys,Automated script passed 3 languages 99 references 8 sections,PASS,2026-12-06,docs/evidence/local-browser-log.md,
+T-15,,assets,Inspect portrait load and alternative text,Image loads and alt is translated,Loaded and Kazakh alt present,PASS,2026-12-06,docs/evidence/local-browser-log.md,

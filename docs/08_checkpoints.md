@@ -2,11 +2,21 @@
 
 ## 01 Requirements
 
+Prepared in commit 5fd60e3: 8 FR, 6 NFR, 6 user stories, 12 AC, privacy boundaries and two iterations. Teacher approval has not been observed. Ask the teacher to review scope and public/private content.
+
 ## 02 Design
+
+Prepared in commit 5fd60e3: sitemap, desktop/mobile wireframes, sequence and component diagrams, architecture and trade-offs. Teacher approval has not been observed.
 
 ## 03 Prototype
 
+First usable local prototype was committed as 8e36877. The three-language page, navigation and project cards were inspected in a browser. This is an internal prototype review, not a claim of teacher supervision.
+
 ## 04 Quality
 
+Automated source checks and local browser observations are documented in docs/04_testing.md. Three cases remain FAIL or unverified: exact 375 px viewport, valid mailto draft in a normal browser, and full keyboard-only walk. Independent human testing and teacher quality review are pending.
+
 ## 05 Launch
+
+Pending InfinityFree account creation, HTTPS upload, hosted checks, final PDFs, presentation, v1.0 tag and form response. Do not mark this checkpoint complete before the public site is verified.
 

@@ -55,26 +55,51 @@ nav.querySelectorAll("a").forEach(link => {
   link.addEventListener("click", () => {
     nav.classList.remove("is-open");
     menu.setAttribute("aria-expanded", "false");
+    const target = document.querySelector(link.getAttribute("href"));
+    if (target) window.setTimeout(() => target.focus({ preventScroll: true }), 0);
   });
 });
 
 document.getElementById("contact-form").addEventListener("submit", event => {
   event.preventDefault();
-  const name = document.getElementById("contact-name").value.trim();
-  const email = document.getElementById("contact-email").value.trim();
-  const message = document.getElementById("contact-message").value.trim();
+  const nameField = document.getElementById("contact-name");
+  const emailField = document.getElementById("contact-email");
+  const messageField = document.getElementById("contact-message");
+  const name = nameField.value.trim();
+  const email = emailField.value.trim();
+  const message = messageField.value.trim();
   const strings = content[language];
   status.classList.remove("success");
+  for (const field of [nameField, emailField, messageField]) field.removeAttribute("aria-invalid");
   if (!name || !email || !message) {
     status.textContent = strings.formEmpty;
+    const missing = [nameField, emailField, messageField].find(field => !field.value.trim());
+    missing.setAttribute("aria-invalid", "true");
+    missing.focus();
+    return;
+  }
+  if (name.length > 80) {
+    status.textContent = strings.formNameLong;
+    nameField.setAttribute("aria-invalid", "true");
+    nameField.focus();
+    return;
+  }
+  if (email.length > 254) {
+    status.textContent = strings.formEmailLong;
+    emailField.setAttribute("aria-invalid", "true");
+    emailField.focus();
     return;
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     status.textContent = strings.formEmail;
+    emailField.setAttribute("aria-invalid", "true");
+    emailField.focus();
     return;
   }
   if (message.length > 2000) {
     status.textContent = strings.formLong;
+    messageField.setAttribute("aria-invalid", "true");
+    messageField.focus();
     return;
   }
   const subject = encodeURIComponent(`Portfolio message from ${name}`);
