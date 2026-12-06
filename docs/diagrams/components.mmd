@@ -1,0 +1,8 @@
+flowchart LR
+  Browser[Visitor browser] --> HTML[index.html sections]
+  HTML --> CSS[style.css responsive layout]
+  HTML --> App[app.js interactions]
+  App --> Dictionary[content.js kk ru en]
+  App --> Store[localStorage language only]
+  App --> Mail[Visitor mail client]
+  Host[InfinityFree HTTPS static host] --> HTML

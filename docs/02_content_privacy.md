@@ -1,12 +1,18 @@
 # Content, privacy and ethics
 
-## Content inventory (kk, ru, en)
+All text is maintained in src/content.js with kk, ru and en entries. Education, interests, sports, volunteering, future plans and achievements were supplied by Alibek in the project chat on 6 December 2026. Project technology was checked against public repository manifests and READMEs.
 
-## Public / private / omitted
+| Item | Class | Source and owner | Decision |
+| --- | --- | --- | --- |
+| Name, KBTU major, school, projects, interests | Public | Alibek | Publish on request |
+| Professional email, GitHub, LinkedIn | Public | Alibek | Publish as contact links |
+| Portrait | Private until approved | Alibek | Await explicit reply |
+| AI/ML certificate | Private document | Alibek | Do not publish; mention participation only |
+| Phone, address, grades, IDs, passwords | Omitted | Not collected | Never publish |
+| Other people's photos or details | Omitted | N/A | Permission required |
 
-## Permissions
+The design uses original CSS shapes and text marks rather than copied logos, photos or icons.
 
-## Risk assessment: oversharing, copyright, false claims, bias, account security
+## Risks and contact
 
-## Contact method
-
+Oversharing: publish only approved facts. Copyright: link to projects but do not copy their media. False claims: distinguish confirmed hackathon participation from an unverified prize; mark the BCC internship as user-reported. Bias: manually review AI-written wording and translations. Account security: no login or stored visitor data; hosting credentials never enter Git. The contact form validates locally and opens a mail draft; this site does not retain messages. Direct email and professional links remain available.

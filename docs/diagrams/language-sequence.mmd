@@ -1,0 +1,13 @@
+sequenceDiagram
+  actor Visitor
+  participant UI as Language buttons
+  participant App as app.js
+  participant Dict as content.js
+  participant Store as localStorage
+  Visitor->>UI: Select KK RU or EN
+  UI->>App: language code
+  App->>Dict: read translations
+  Dict-->>App: strings
+  App->>App: update text metadata and html lang
+  App->>Store: save code
+  App-->>Visitor: same section in selected language

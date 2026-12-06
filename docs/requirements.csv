@@ -1,1 +1,33 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitors can switch the complete interface among Kazakh Russian and English,high,1
+FR-02,FR,,Visitors can navigate to each required content section,high,1
+FR-03,FR,,Visitors can read accurate education and selected subject summaries,high,1
+FR-04,FR,,Visitors can read activities and evidenced achievements,medium,1
+FR-05,FR,,Visitors can inspect projects with working public links,high,1
+FR-06,FR,,Visitors can read future plans and contact details,medium,1
+FR-07,FR,,Visitors can read a concise privacy statement,high,1
+FR-08,FR,,Visitors can use a validated contact form that opens their mail client,medium,2
+NFR-01,NFR,,Layout works at 375px without horizontal scrolling,high,1
+NFR-02,NFR,,Keyboard navigation and visible focus work across controls,high,1
+NFR-03,NFR,,No private identifiers secrets or protected files are published,high,1
+NFR-04,NFR,,Every published resource uses HTTPS and loads without an essential broken link,high,2
+NFR-05,NFR,,Site loads without runtime frameworks or external dependencies,medium,2
+NFR-06,NFR,,Translations are maintained in one separate content dictionary,medium,2
+US-01,US,FR-01,As a visitor I can choose my preferred language and remain in context,high,1
+AC-01,AC,US-01,"Given the page When I select Kazakh Then essential text and html lang are Kazakh",high,1
+AC-02,AC,US-01,"Given the page When I select Russian Then essential text and html lang are Russian",high,1
+AC-03,AC,US-01,"Given the page When I select English Then essential text and html lang are English",high,1
+US-02,US,FR-02,As a visitor I can jump to each section from navigation,high,1
+AC-04,AC,US-02,"Given the desktop menu When I select Projects Then the projects section is reached",high,1
+AC-05,AC,US-02,"Given a 375px screen When I open the menu Then navigation remains usable without horizontal scrolling",high,1
+US-03,US,FR-03,As a reviewer I can find real education and subject information,high,1
+AC-06,AC,US-03,"Given the education section When it renders Then KBTU Information Systems and the prior school appear",high,1
+AC-07,AC,US-03,"Given the subjects section When it renders Then four subject summaries appear",medium,1
+US-04,US,FR-05,As a visitor I can inspect project evidence,high,1
+AC-08,AC,US-04,"Given the projects section When I open the repository links Then their HTTPS destinations respond",high,1
+AC-09,AC,US-04,"Given the projects section When I open live demo links Then working demos appear or limitations are stated",high,2
+US-05,US,FR-08,As a visitor I can contact Alibek without sending data to this site,medium,2
+AC-10,AC,US-05,"Given an empty contact form When I submit Then a translated validation error appears",medium,2
+AC-11,AC,US-05,"Given a valid contact form When I submit Then a mailto draft opens and no site data is stored",medium,2
+US-06,US,FR-07,As a privacy-conscious visitor I can understand published data and use accessible controls,high,2
+AC-12,AC,US-06,"Given keyboard-only use When I tab through controls Then focus is visible and privacy text is reachable",high,2
