@@ -6,12 +6,12 @@ All text is maintained in src/content.js with kk, ru and en entries. Education, 
 | --- | --- | --- | --- |
 | Name, KBTU major, school, projects, interests | Public | Alibek | Publish on request |
 | Professional email, GitHub, LinkedIn | Public | Alibek | Publish as contact links |
-| Portrait | Private until approved | Alibek | Await explicit reply |
+| Portrait | Public with permission | Alibek | Approved in chat on 6 December 2026; publish |
 | AI/ML certificate | Private document | Alibek | Do not publish; mention participation only |
 | Phone, address, grades, IDs, passwords | Omitted | Not collected | Never publish |
 | Other people's photos or details | Omitted | N/A | Permission required |
 
-The design uses original CSS shapes and text marks rather than copied logos, photos or icons.
+The portrait was supplied and approved by Alibek. The design uses original CSS shapes and text marks rather than copied logos or icons.
 
 ## Risks and contact
 

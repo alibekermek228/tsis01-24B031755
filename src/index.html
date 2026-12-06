@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="Alibek Yermekuly: Information Systems student at KBTU, projects and interests.">
+  <title>Alibek Yermekuly | Information Systems</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#intro" aria-label="Alibek, home" data-i18n-aria-label="homeLabel">A<span class="wordmark-line"></span>Y</a>
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-i18n-aria-label="navLabel">
+      <a href="#intro" data-i18n="navIntro">Intro</a>
+      <a href="#education" data-i18n="navEducation">Education</a>
+      <a href="#subjects" data-i18n="navSubjects">Subjects</a>
+      <a href="#activities" data-i18n="navActivities">Activities</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#plans" data-i18n="navPlans">Plans</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+      <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
+    </nav>
+    <div class="header-actions">
+      <div class="languages" role="group" aria-label="Select language" data-i18n-aria-label="languageLabel">
+        <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk" aria-pressed="false">ҚАЗ</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru" aria-pressed="false">РУС</button>
+        <button type="button" data-testid="lang-en" data-lang="en" lang="en" aria-pressed="true">ENG</button>
+      </div>
+      <button class="menu-toggle" type="button" data-testid="menu" aria-expanded="false" aria-controls="primary-nav" data-i18n-aria-label="menu">
+        <span></span><span></span><span class="sr-only" data-i18n="menu">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="intro" data-section="intro" tabindex="-1">
+      <div class="hero-copy">
+        <p class="kicker" data-i18n="eyebrow">INFORMATION SYSTEMS / KBTU</p>
+        <h1 data-i18n="heroName">Alibek Yermekuly</h1>
+        <p class="hero-lead" data-i18n="heroLead">I build practical software and want to understand how intelligent systems work.</p>
+        <p class="hero-detail" data-i18n="heroDetail">Third-year Information Systems student at KBTU, based in Almaty. I work across frontend and backend projects, and I am growing toward machine learning research.</p>
+        <div class="hero-actions">
+          <a class="solid-link" href="#projects" data-i18n="explore">Explore projects</a>
+          <span class="availability"><span class="availability-dot"></span><span data-i18n="available">Open to learning and collaboration</span></span>
+        </div>
+      </div>
+      <div class="hero-aside">
+        <img class="portrait" src="./assets/portrait.jpg" alt="Portrait of Alibek Yermekuly" data-i18n-alt="portraitAlt" width="800" height="960">
+        <div class="portrait-caption"><span data-i18n="portraitName">ALIBEK YERMEKULY</span><span data-i18n="portraitPlace">ALMATY / KAZAKHSTAN</span></div>
+      </div>
+    </section>
+
+    <div class="index-strip section-shell" aria-label="Personal index" data-i18n-aria-label="indexLabel">
+      <span data-i18n="index">PERSONAL INDEX</span>
+      <span data-i18n="indexA">Student</span>
+      <span data-i18n="indexB">Builder</span>
+      <span data-i18n="indexC">Future researcher</span>
+    </div>
+
+    <section class="section-shell content-section" id="education" data-section="education" tabindex="-1">
+      <div class="section-heading"><p class="kicker" data-i18n="educationKicker">01 / FOUNDATION</p><h2 data-i18n="educationTitle">Education</h2><p data-i18n="educationLead">A foundation in software, data and systems.</p></div>
+      <div class="education-grid">
+        <div><p class="micro" data-i18n="universityLabel">UNIVERSITY</p><h3 data-i18n="university">Kazakh-British Technical University</h3></div>
+        <div><p class="micro" data-i18n="majorLabel">MAJOR</p><h3 data-i18n="major">Information Systems / Year 3</h3></div>
+        <div><p class="micro" data-i18n="schoolLabel">PREVIOUS SCHOOL</p><h3 data-i18n="school">Gymnasium No. 35, Almaty</h3></div>
+      </div>
+    </section>
+
+    <section class="section-shell content-section" id="subjects" data-section="subjects" tabindex="-1">
+      <div class="section-heading"><p class="kicker" data-i18n="subjectsKicker">02 / SELECTED STUDIES</p><h2 data-i18n="subjectsTitle">Subjects</h2><p data-i18n="subjectsLead">These summaries describe typical course topics, not individual grades or certificates.</p></div>
+      <div class="subject-grid">
+        <article class="lined-card"><span class="card-index">01</span><h3 data-i18n="subject1">Algorithms & Data Structures</h3><p data-i18n="subject1Body">Selecting data structures, reasoning about complexity, and implementing search and sorting techniques.</p></article>
+        <article class="lined-card"><span class="card-index">02</span><h3 data-i18n="subject2">Databases</h3><p data-i18n="subject2Body">Relational modeling, SQL queries, normalization, indexing, and basic transaction concepts.</p></article>
+        <article class="lined-card"><span class="card-index">03</span><h3 data-i18n="subject3">Computer Networks</h3><p data-i18n="subject3Body">Network layers, IP addressing, routing basics, and how web protocols move data.</p></article>
+        <article class="lined-card"><span class="card-index">04</span><h3 data-i18n="subject4">Object-Oriented Programming</h3><p data-i18n="subject4Body">Classes, interfaces, encapsulation, inheritance, polymorphism, and maintainable program design.</p></article>
+      </div>
+    </section>
+
+    <section class="section-shell content-section" id="activities" data-section="activities" tabindex="-1">
+      <div class="section-heading"><p class="kicker" data-i18n="activitiesKicker">03 / BEYOND CODE</p><h2 data-i18n="activitiesTitle">Activities</h2><p data-i18n="activitiesLead">Teamwork, discipline and curiosity outside the classroom.</p></div>
+      <div class="activity-list">
+        <article><h3 data-i18n="activity1">Sport</h3><p data-i18n="activity1Body">I currently train in the gym. Before that, I played football for six years with FC Aifa and FSC United Almaty.</p></article>
+        <article><h3 data-i18n="activity2">Volunteering</h3><p data-i18n="activity2Body">I volunteered with the League of Volunteers in Almaty during 2023–2024.</p></article>
+        <article><h3 data-i18n="activity3">Events & games</h3><p data-i18n="activity3Body">I participated in Decentrathon 5.0 and 6.0 and the AI & Machine Learning Hackathon. I also enjoy CS2 and FIFA.</p></article>
+        <article><h3 data-i18n="activity4">Industry</h3><p data-i18n="activity4Body">In August 2026, I earned an internship opportunity at Bank CenterCredit.</p></article>
+      </div>
+    </section>
+
+    <section class="section-shell content-section" id="projects" data-section="projects" tabindex="-1">
+      <div class="section-heading"><p class="kicker" data-i18n="projectsKicker">04 / SELECTED WORK</p><h2 data-i18n="projectsTitle">Projects</h2><p data-i18n="projectsLead">A few public projects across backend systems and frontend interfaces.</p></div>
+      <div class="project-list">
+        <article class="project-card"><div class="project-top"><span data-i18n="project1Type">BACKEND / GO</span><span>01</span></div><h3 data-i18n="project1Title">Download Service</h3><p data-i18n="project1Body">An asynchronous file download API.</p><p class="stack" data-i18n="project1Stack">Go · Temporal · PostgreSQL · Docker</p><div class="project-links"><a href="https://github.com/alibekermek228/download-service" target="_blank" rel="noopener noreferrer" data-i18n="repository">Repository</a></div></article>
+        <article class="project-card"><div class="project-top"><span data-i18n="project2Type">FULL STACK / TRAVEL</span><span>02</span></div><h3 data-i18n="project2Title">NomadTrips</h3><p data-i18n="project2Body">A Kazakhstan travel service with tour discovery, bookings, accounts and an AI concierge.</p><p class="stack" data-i18n="project2Stack">Next.js · React · Tailwind CSS · FastAPI · PostgreSQL</p><div class="project-links"><a href="https://github.com/alibekermek228/NomadTrips" target="_blank" rel="noopener noreferrer" data-i18n="repository">Repository</a><a href="https://nomadtrips-app-alibekermek228s-projects.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="liveDemo">Live demo</a></div></article>
+        <article class="project-card"><div class="project-top"><span data-i18n="project3Type">FRONTEND / CRYPTO</span><span>03</span></div><h3 data-i18n="project3Title">Dexis Crypto App</h3><p data-i18n="project3Body">A live crypto-themed frontend project focused on interface composition and responsive presentation.</p><p class="stack" data-i18n="project3Stack">React · Tailwind CSS</p><div class="project-links"><a href="https://dexis-cryptoapp.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="liveDemo">Live demo</a></div></article>
+      </div>
+    </section>
+
+    <section class="section-shell content-section plans-section" id="plans" data-section="plans" tabindex="-1">
+      <div class="section-heading"><p class="kicker" data-i18n="plansKicker">05 / WHAT IS NEXT</p><h2 data-i18n="plansTitle">Plans</h2><p data-i18n="plansLead">From building interfaces and services toward research.</p></div>
+      <p class="plans-body" data-i18n="plansBody">I want to study machine learning more deeply, continue my education in the United States, and work toward a research role at Anthropic. This is a future goal, not a current affiliation.</p>
+    </section>
+
+    <section class="section-shell content-section contact-section" id="contact" data-section="contact" tabindex="-1">
+      <div class="section-heading"><p class="kicker" data-i18n="contactKicker">06 / SAY HELLO</p><h2 data-i18n="contactTitle">Contact</h2><p data-i18n="contactLead">For projects, internships or a conversation about software.</p></div>
+      <div class="contact-grid">
+        <form id="contact-form" novalidate>
+          <label for="contact-name" data-i18n="nameLabel">Your name</label><input id="contact-name" name="name" type="text" maxlength="80" autocomplete="name" data-i18n-placeholder="namePlaceholder" placeholder="Name" required>
+          <label for="contact-email" data-i18n="emailLabel">Your email</label><input id="contact-email" name="email" type="email" maxlength="254" autocomplete="email" data-i18n-placeholder="emailPlaceholder" placeholder="you@example.com" required>
+          <label for="contact-message" data-i18n="messageLabel">Message</label><textarea id="contact-message" name="message" rows="4" maxlength="2000" data-i18n-placeholder="messagePlaceholder" placeholder="What would you like to discuss?" required></textarea>
+          <button class="solid-link" type="submit" data-i18n="send">Open mail draft</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          <p class="contact-hint" data-i18n="contactHint">The form opens a draft in your mail application. This website does not store or send the message itself.</p>
+        </form>
+        <div class="direct-links"><p class="micro" data-i18n="direct">DIRECT LINKS</p><a href="mailto:alibekermek254@gmail.com">alibekermek254@gmail.com</a><a href="https://github.com/alibekermek228" target="_blank" rel="noopener noreferrer">github.com/alibekermek228</a><a href="https://www.linkedin.com/in/alibek-ermekov-1b961b391/" target="_blank" rel="noopener noreferrer">LinkedIn / Alibek Ermekov</a></div>
+      </div>
+    </section>
+
+    <section class="section-shell content-section privacy-section" id="privacy" data-section="privacy" tabindex="-1">
+      <div class="section-heading"><p class="kicker" data-i18n="privacyKicker">07 / PRIVACY</p><h2 data-i18n="privacyTitle">Privacy</h2></div>
+      <p data-i18n="privacyBody">This public site shares selected education, interests and project links with my permission. It uses no analytics, tracking cookies, account system or server-side contact storage. Your language preference stays only in your browser. External links have their own privacy policies.</p>
+    </section>
+  </main>
+  <footer class="section-shell site-footer"><span data-i18n="footer">Built as a student portfolio. © 2026 Alibek Yermekuly.</span><a href="#intro" data-i18n="backTop">Back to top</a></footer>
+</body>
+</html>
