@@ -1,4 +1,7 @@
-URL: https://
+URL: pending verified InfinityFree HTTPS deployment
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required; the site has no login
 Known limitations:
+The contact form uses mailto and requires the visitor's email application.
+The controlled browser could not verify valid mailto navigation.
+Production and independent human checks remain pending.

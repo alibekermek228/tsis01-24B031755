@@ -10,7 +10,7 @@ One responsive personal website with eight required sections, three complete lan
 
 ## Constraints and risks
 
-Use the course template and exact machine-checkable markers. Deploy the same src/ files to an InfinityFree free subdomain over HTTPS. Risks: inflated claims, broken external links, incomplete translations, exposed secrets and misleading contact behavior. The supplied certificate confirms hackathon participation, not a prize claim.
+Use the course template and exact machine-checkable markers. Deploy the same src/ files to an InfinityFree free subdomain over HTTPS. Risks: inflated claims, broken external links, incomplete translations, exposed secrets and misleading contact behavior. The student personally confirms a hackathon prize place; the supplied certificate documents participation only.
 
 ## Prioritized backlog and iterations
 

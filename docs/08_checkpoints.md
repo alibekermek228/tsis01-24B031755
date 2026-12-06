@@ -14,7 +14,7 @@ First usable local prototype was committed as 8e36877. The three-language page, 
 
 ## 04 Quality
 
-Automated source checks and local browser observations are documented in docs/04_testing.md. Three cases remain FAIL or unverified: exact 375 px viewport, valid mailto draft in a normal browser, and full keyboard-only walk. Independent human testing and teacher quality review are pending.
+Automated source checks and local browser observations are documented in docs/04_testing.md. The exact 375 px viewport and a keyboard-only route to Privacy now pass in Chrome. A valid mailto draft in a normal browser and independent human testing remain open. Teacher quality review is pending.
 
 ## 05 Launch
 
