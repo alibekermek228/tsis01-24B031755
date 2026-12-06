@@ -15,4 +15,4 @@ The reviewer inspected the requirements CSV, the one-page architecture, three-la
 | R-05 | Add a login to protect contact details | rejected | Public professional contact is intentional; auth creates accounts and secrets outside this portfolio's scope | docs/01_requirements.md, docs/02_content_privacy.md |
 | R-06 | Reduce long mobile headings | accepted | Kazakh heading caused 664 px scrollWidth at 618 px viewport | src/style.css, T-05 |
 
-The current browser policy blocked the valid mailto test; it remains a failed verification rather than a false PASS.
+The controlled browser blocked the valid mailto test, but the student later confirmed the draft opened in a normal browser; T-12 is therefore PASS with evidence in docs/evidence/mailto-manual-check.md.

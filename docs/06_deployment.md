@@ -26,5 +26,5 @@ The hosted check verified home load over HTTPS, all three language buttons and `
 
 ## Hosting limitations
 
-The contact form opens the visitor's mail application; it has no server endpoint. The controlled browser blocks mailto navigation, so this step requires a normal-browser test. Do not publish hosting credentials or private screenshots.
+The contact form opens the visitor's mail application; it has no server endpoint. The controlled browser blocks mailto navigation, while the normal-browser draft confirmation is recorded in docs/evidence/mailto-manual-check.md. Do not publish hosting credentials or private screenshots.
 
