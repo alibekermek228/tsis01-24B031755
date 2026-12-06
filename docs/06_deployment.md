@@ -18,7 +18,7 @@ Pending. The local prototype and public source repository were prepared on 6 Dec
 
 ## Screenshots
 
-The local browser test is recorded in docs/evidence/local-browser-log.md. Hosted screenshots are pending.
+The local browser test is recorded in docs/evidence/local-browser-log.md. Local screenshots at 375 px and 1440 px are in docs/evidence/. Hosted screenshots are pending.
 
 ## Checks on hosted site
 

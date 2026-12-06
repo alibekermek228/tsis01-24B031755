@@ -1,7 +1,11 @@
+import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const modules = 'C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules';
+const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..');
+const evidence = path.join(root, 'docs', 'evidence');
+await fs.mkdir(evidence, { recursive: true });
 const { chromium } = await import(pathToFileURL(path.join(modules, 'playwright/index.mjs')).href);
 const browser = await chromium.launch({ headless: true, executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
 try {
@@ -15,6 +19,7 @@ try {
     }
     console.log(`${language}: ${JSON.stringify(state)}`);
   }
+  await page.screenshot({ path: path.join(evidence, 'local-mobile-375.png'), fullPage: true });
   await page.getByTestId('menu').click();
   const menuOpen = await page.getByTestId('menu').getAttribute('aria-expanded');
   if (menuOpen !== 'true') throw new Error(`menu did not open: ${menuOpen}`);
@@ -50,6 +55,9 @@ try {
   const keyboard = await page.evaluate(() => ({ hash: location.hash, active: document.activeElement?.getAttribute('data-section') }));
   if (keyboard.hash !== '#privacy' || keyboard.active !== 'privacy') throw new Error(`keyboard navigation failed: ${JSON.stringify(keyboard)}`);
   console.log(`keyboard: ${JSON.stringify(keyboard)}`);
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('http://127.0.0.1:4175/', { waitUntil: 'networkidle' });
+  await page.screenshot({ path: path.join(evidence, 'local-desktop-1440.png'), fullPage: true });
 } finally {
   await browser.close();
 }

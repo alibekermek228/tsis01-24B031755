@@ -11,7 +11,9 @@ Continuation of the implementation request after the student approved public use
 
 ## Exact prompt
 
-> Можно ли публично разместить присланное портретное фото на личном сайте? — Да, используй фото
+> Да, используй фото
+
+The preceding assistant question asked whether the portrait could be published on the site.
 
 ## Complete response
 

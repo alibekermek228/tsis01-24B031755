@@ -11,7 +11,9 @@ The student said there was no InfinityFree account; local verification continued
 
 ## Exact prompt
 
-> Есть ли у тебя уже аккаунт InfinityFree и бесплатный поддомен для этого сайта? Пароли сюда не присылай. — Аккаунта ещё нет
+> Аккаунта ещё нет
+
+The preceding assistant question asked about the InfinityFree account and free subdomain.
 
 ## Complete response
 

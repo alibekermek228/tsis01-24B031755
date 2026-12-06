@@ -1,6 +1,6 @@
 # Content, privacy and ethics
 
-All text is maintained in src/content.js with kk, ru and en entries. Education, interests, sports, volunteering, future plans and achievements were supplied by Alibek in the project chat on 6 December 2026. Project technology was checked against public repository manifests and READMEs.
+Translated text is maintained in src/content.js with kk, ru and en entries; src/index.html contains the initial English fallback. Education, interests, sports, volunteering, future plans and achievements were supplied by Alibek in the project chat on 6 December 2026. Project technology was checked against public repository manifests and READMEs.
 
 | Item | Class | Source and owner | Decision |
 | --- | --- | --- | --- |
