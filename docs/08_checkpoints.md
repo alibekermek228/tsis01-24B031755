@@ -18,5 +18,5 @@ Automated source checks and local browser observations are documented in docs/04
 
 ## 05 Launch
 
-The InfinityFree account, free HTTPS subdomain and `htdocs` upload are complete. Hosted desktop and 375 px checks pass and are recorded in `docs/evidence/hosted-check.md`. Final PDFs and presentation are regenerated after the deployment update. The v1.0 tag and Microsoft Forms response remain release steps; the independent human test and normal-browser mailto check are still open.
+The InfinityFree account, free HTTPS subdomain and `htdocs` upload are complete. Hosted desktop and 375 px checks pass and are recorded in `docs/evidence/hosted-check.md`. Final PDFs and presentation are regenerated after the deployment update, and the `v1.0` tag is pushed. The Microsoft Forms response remains a student submission step; the independent human test and normal-browser mailto check are still open.
 
