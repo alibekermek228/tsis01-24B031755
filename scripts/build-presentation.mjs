@@ -78,11 +78,11 @@ text(slide, 'Iteration two detail', 'Fixed a Kazakh mobile heading that overflow
 slide.speakerNotes.text = 'Source: docs/01_requirements.md, docs/03_design.md and Git commit history.';
 
 slide = body('Test results', 'Observed local and hosted results as of 6 December 2026', 5);
-text(slide, 'Pass count', '20', 74, 282, 320, 144, '76pt', white, true);
+text(slide, 'Pass count', '21', 74, 282, 320, 144, '76pt', white, true);
 text(slide, 'Pass label', 'PASS', 74, 426, 320, 46, '19pt', '#CFCFCF', true);
-text(slide, 'Open count', '1', 490, 282, 320, 144, '76pt', white, true);
+text(slide, 'Open count', '0', 490, 282, 320, 144, '76pt', white, true);
 text(slide, 'Open label', 'OPEN OR BLOCKED', 490, 426, 400, 46, '19pt', '#CFCFCF', true);
-text(slide, 'Open detail', 'Valid mailto draft remains open; the phone review is recorded.', 74, 540, 1060, 92, '18pt', '#B8B8B8');
+text(slide, 'Open detail', 'All 21 automated, hosted and manual checks are recorded as PASS.', 74, 540, 1060, 92, '18pt', '#B8B8B8');
 slide.speakerNotes.text = 'Source: docs/tests.csv, 21 test rows. FAIL means an unmet or unverified criterion.';
 
 slide = body('Release status', 'Public source and production host are verified', 6);
@@ -90,8 +90,8 @@ text(slide, 'Repository heading', 'PUBLIC REPOSITORY', 74, 278, 1060, 42, '17pt'
 text(slide, 'Repository URL', 'github.com/alibekermek228/tsis01-24B031755', 74, 328, 1080, 65, '24pt', white);
   rule(slide, 74, 422, 1130);
 text(slide, 'Next heading', 'BEFORE FINAL SUBMISSION', 74, 452, 1050, 42, '17pt', gray, true);
-text(slide, 'Next steps', 'Verify the mailto draft in a normal browser and enter the v1.0 SHA in Microsoft Forms.', 74, 505, 1080, 126, '19pt', '#E0E0E0');
-slide.speakerNotes.text = 'Source: docs/04_testing.md, docs/06_deployment.md and TSIS Submission Guide. Hosting, hosted checks and the phone review are complete; only mailto remains open.';
+text(slide, 'Next steps', 'Enter the v1.0 SHA in Microsoft Forms and submit the five required files.', 74, 505, 1080, 126, '19pt', '#E0E0E0');
+slide.speakerNotes.text = 'Source: docs/04_testing.md, docs/06_deployment.md and TSIS Submission Guide. All functional, hosted and manual checks are complete.';
 
 const tmp = path.join(root, 'tmp', 'presentation');
 await fs.mkdir(tmp, { recursive: true });

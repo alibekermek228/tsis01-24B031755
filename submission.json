@@ -13,8 +13,5 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": [
-    "The mailto contact form requires the visitor's email application; a valid draft could not be verified in the controlled browser.",
-    "A normal-browser mailto draft check is still pending."
-  ]
+  "known_limitations": []
 }

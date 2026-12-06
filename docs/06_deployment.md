@@ -22,7 +22,7 @@ The local browser test is recorded in docs/evidence/local-browser-log.md. Local 
 
 ## Checks on hosted site
 
-The hosted check verified home load over HTTPS, all three language buttons and `<html lang>`, all eight sections, desktop and 375 px mobile, project links, keyboard focus and the absence of removed personal content. Outcomes are in docs/tests.csv and docs/evidence/hosted-check.md. The iPhone 17 Safari review is recorded in docs/evidence/manual-phone-test.md; only the normal-browser mailto draft check remains pending.
+The hosted check verified home load over HTTPS, all three language buttons and `<html lang>`, all eight sections, desktop and 375 px mobile, project links, keyboard focus and the absence of removed personal content. Outcomes are in docs/tests.csv and docs/evidence/hosted-check.md. The iPhone 17 Safari review and normal-browser mail draft confirmation are recorded in docs/evidence/.
 
 ## Hosting limitations
 

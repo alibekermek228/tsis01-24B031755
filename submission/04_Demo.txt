@@ -2,6 +2,5 @@ URL: https://alibek-ermek.nfy.fyi/
 Release tag: v1.0 (full SHA is recorded with `git rev-parse v1.0`)
 Test credentials: not required; the site has no login
 Known limitations:
-The contact form uses mailto and requires the visitor's email application.
-The controlled browser could not verify valid mailto navigation.
-The iPhone 17 Safari manual review is recorded in docs/evidence/manual-phone-test.md; hosted checks are recorded in docs/evidence/hosted-check.md.
+The contact form uses mailto and requires the visitor's email application; the normal-browser draft was confirmed.
+The iPhone 17 Safari manual review is recorded in docs/evidence/manual-phone-test.md; mailto confirmation is in docs/evidence/mailto-manual-check.md.
